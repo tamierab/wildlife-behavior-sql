@@ -1,0 +1,9 @@
+observation_id,species,observed_at,latitude,longitude,habitat,behavior,temp_c
+1,Red Fox,2026-05-02 05:40:00,41.108,-73.795,forest_edge,foraging,11.2
+2,White-tailed Deer,2026-05-02 06:15:00,41.112,-73.790,meadow,grazing,12.0
+3,Coyote,2026-05-02 22:10:00,41.104,-73.801,forest_edge,traveling,10.4
+4,Red Fox,2026-05-03 06:05:00,41.109,-73.794,meadow,foraging,13.1
+5,Barred Owl,2026-05-03 21:30:00,41.115,-73.788,riparian,calling,11.8
+6,White-tailed Deer,2026-05-04 18:45:00,41.111,-73.792,forest_edge,grazing,16.5
+7,Coyote,2026-05-05 04:50:00,41.106,-73.799,riparian,foraging,9.7
+8,Red Fox,2026-05-05 19:20:00,41.108,-73.796,forest_edge,resting,15.0

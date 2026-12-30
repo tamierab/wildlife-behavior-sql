@@ -1,6 +1,9 @@
-.venv/
 __pycache__/
-.DS_Store
+*.py[cod]
+.venv/
 .idea/
-*.csv
-!data/sample.csv
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.dp
